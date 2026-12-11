@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Photo here">
-<rect width="720" height="1280" fill="#3A2E25"/>
-<rect x="36" y="64" width="648" height="1152" rx="12" fill="none" stroke="#C9BCAC" stroke-opacity=".35" stroke-width="2" stroke-dasharray="10 10"/>
-<g fill="none" stroke="#C9BCAC" stroke-opacity=".7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(324,560) scale(1.5)"><rect x="0" y="8" width="48" height="34" rx="4"/><circle cx="24" cy="25" r="9"/><path d="M14 8l3-5h14l3 5"/></g>
-<text x="360" y="660" text-anchor="middle" font-family="Jost, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="2" fill="#F4EBDD" fill-opacity=".85">Photo here</text>
-</svg>

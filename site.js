@@ -1,6 +1,6 @@
 /*
   site.js
-  Below-fold motion for the Driftwood Massage Clinic sample site.
+  Below-fold motion for the Massage Clinic website mock-up.
 
   Vanilla JS, no libraries, no build step. Owns: the spine drive, the hold
   interaction, per-child staggered reveal choreography, the word-mask heading
