@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driftwood Massage Clinic | Massage Therapy &amp; Reflexology in Anytown, ON</title>
+<meta name="description" content="A sample website for a fictional clinic: massage therapy, reflexology and natural facials in Anytown, ON. Three practitioners, evening and Saturday hours.">
+<meta name="theme-color" content="#17120E">
+
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317120E'/%3E%3Cg transform='translate(13,6) scale(0.8)'%3E%3Cellipse cx='24' cy='52' rx='19' ry='9' fill='%23F4EBDD'/%3E%3Cellipse cx='24' cy='33' rx='13.5' ry='7.5' fill='%23F4EBDD'/%3E%3Cellipse cx='24' cy='17' rx='8.5' ry='6.5' fill='%23F4EBDD'/%3E%3C/g%3E%3C/svg%3E">
+
+
+<link rel="manifest" href="site.webmanifest">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Driftwood Massage Clinic">
+<meta property="og:title" content="Driftwood Massage Clinic | Massage Therapy &amp; Reflexology in Anytown, ON">
+<meta property="og:description" content="A sample website for a fictional clinic: massage therapy, reflexology and natural facials in Anytown, ON. Three practitioners, evening and Saturday hours.">
+
+<meta property="og:url" content="https://haydnm17.github.io/sample-massage-clinic/">
+
+
+<meta name="twitter:card" content="summary_large_image">
+
+
+<link rel="canonical" href="https://haydnm17.github.io/sample-massage-clinic/">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["MedicalClinic", "HealthAndBeautyBusiness"],
+  "name": "Driftwood Massage Clinic",
+  "description": "A fictional massage therapy clinic used as a sample website.",
+  "telephone": "+1-555-010-0102",
+  "email": "hello@example.com",
+  "priceRange": "$40-$150",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Sample Street",
+    "addressLocality": "Anytown",
+    "addressRegion": "ON",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
+  ],
+  "url": "https://haydnm17.github.io/sample-massage-clinic/"
+}
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden" class="cairn-sprite">
+  <symbol id="cairn" viewBox="0 0 48 64">
+    <ellipse cx="24" cy="52" rx="19" ry="9" fill="currentColor"/>
+    <ellipse cx="24" cy="33" rx="13.5" ry="7.5" fill="currentColor"/>
+    <ellipse cx="24" cy="17" rx="8.5" ry="6.5" fill="currentColor"/>
+  </symbol>
+  
+  <symbol id="star" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 1.6l3.09 6.26 6.91 1-5 4.87 1.18 6.87L12 17.35l-6.18 3.25L7 13.73l-5-4.87 6.91-1z"/>
+  </symbol>
+  
+  <symbol id="chev" viewBox="0 0 30 9">
+    <path d="M1.4 1.4 15 7.6 28.6 1.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="#hero">
+    <svg aria-hidden="true"><use href="#cairn"/></svg>
+    <span class="brand__word">Driftwood</span>
+  </a>
+  <nav class="nav" id="navList" aria-label="Main">
+    <a class="nav__link" href="#hero">Home</a>
+    <a class="nav__link" href="#intro">About</a>
+    <a class="nav__link" href="#practitioners">Practitioners</a>
+    <a class="nav__link" href="#treatments">Treatments</a>
+    <a class="nav__link" href="#fees">Fees</a>
+    <a class="nav__link" href="#visit">Visit</a>
+    <a class="nav__link" href="#reviews">Reviews</a>
+    <a class="nav__link" href="#faq">FAQ</a>
+    <a class="nav__link" href="#book">Book</a>
+  </nav>
+  <div class="header-actions">
+    <a class="btn btn--ghost btn--sm" href="tel:+15550100102">(555) 010-0102</a>
+    <a class="btn btn--primary btn--sm" href="#book">Book</a>
+  </div>
+  <button class="nav__toggle" id="navToggle" aria-controls="navList" aria-expanded="false">Menu</button>
+</header>
+
+<div class="spine" id="spine" aria-hidden="true">
+  <span class="spine__rule"></span>
+  <span class="spine__node" data-for="intro"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+  <span class="spine__node" data-for="practitioners"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+  <span class="spine__node" data-for="treatments"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+  <span class="spine__node" data-for="fees"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+  <span class="spine__node" data-for="visit"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+  <span class="spine__node" data-for="reviews"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+  <span class="spine__node" data-for="faq"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+  <span class="spine__node" data-for="book"><svg aria-hidden="true"><use href="#cairn"/></svg></span>
+</div>
+
+<main id="main" tabindex="-1">
+
+  
+  <section id="hero" class="hero">
+    <div class="hero__stage film-failed" id="heroStage">
+      <div class="hero__poster" id="heroPoster"></div>
+      
+      <canvas class="hero__film" id="heroFilm" aria-hidden="true"></canvas>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      
+      <div class="hero__blackout" aria-hidden="true"></div>
+      <svg class="hero__ring" id="heroRing" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3"
+                stroke-dasharray="126" style="stroke-dashoffset:var(--ld,126)"/>
+      </svg>
+      <div class="hero__crest" id="heroCrest">
+        <svg class="hero__mark" aria-hidden="true"><use href="#cairn"/></svg>
+        <p class="hero__wordmark">Driftwood</p>
+      </div>
+      <div class="hero__caption" id="heroCaption">
+        <p class="kicker">
+          <svg aria-hidden="true"><use href="#cairn"/></svg>
+          Massage therapy in Anytown
+        </p>
+        <h1 class="hero__h1">Room to breathe</h1>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--hero" href="#book">Book an appointment</a>
+          <a class="btn btn--ghost" href="#treatments">See treatments</a>
+        </div>
+      </div>
+      
+      <div class="hero__reveal" id="heroReveal">
+        <p class="hero__reveal-kicker" style="--d:0">Driftwood</p>
+        <p class="hero__reveal-hollow" style="--d:.08">Take your time</p>
+        <ul class="hero__reveal-facts">
+          <li style="--d:.3"><strong>Ten</strong><span>treatments to choose from</span></li>
+          <li style="--d:.4"><strong>Three</strong><span>practitioners, booked by name</span></li>
+          <li style="--d:.5"><strong>Open 5 days</strong><span>Tuesday to Saturday</span></li>
+        </ul>
+        <div class="hero__reveal-actions" style="--d:.62">
+          <a class="btn btn--primary btn--hero" href="#book">Book an appointment</a>
+          <a class="btn btn--ghost" href="#treatments">See treatments</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="intro" class="section about tone-tan">
+    <div class="container">
+      <div class="slabel" data-reveal>
+        <span class="slabel__n">01</span>
+        <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+        <span class="slabel__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="shead" data-split="words">About</h2>
+
+      <div class="about__grid">
+        <div class="about__copy" data-reveal data-spotlight>
+          <p>Driftwood is a small, quiet clinic in Anytown. We keep appointments unhurried and listen first, so every visit fits the person on the table.</p>
+          <p>Whether you are easing a sore back, recovering from a long week or just want an hour to yourself, our team is here to help you feel better and stay that way.</p>
+        </div>
+        <div class="about__media" data-reveal>
+          <img class="about__image" data-parallax src="assets/still-oil.jpg" alt="A small ceramic bowl of warm massage oil resting on folded linen" width="1200" height="1600" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="practitioners" class="section practitioners tone-cream">
+    <div class="container">
+      <div class="slabel" data-reveal>
+        <span class="slabel__n">02</span>
+        <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+        <span class="slabel__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="shead" data-split="words">The practitioners</h2>
+
+      <div class="practitioners__grid" data-reveal data-stagger="80">
+
+        <article class="practitioner-card practitioner-card--mara">
+          <div class="practitioner-card__frame">
+            <span class="practitioner-card__photo practitioner-card__icon" role="img" aria-label="Mara, massage therapist"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 33c0-3.3 6.3-6 14-6s14 2.7 14 6-6.3 6-14 6-14-2.7-14-6z"/><path d="M14 23.5c0-2.8 4.5-5 10-5s10 2.2 10 5-4.5 5-10 5-10-2.200-10-5z"/><path d="M18 14.5c0-2 2.7-3.5 6-3.5s6 1.5 6 3.5-2.7 3.5-6 3.5-6-1.5-6-3.5z"/></svg></span>
+          </div>
+          <div class="practitioner-card__body">
+            <h3 class="practitioner-card__name">Mara</h3>
+            <p class="practitioner-card__title">Massage Therapist</p>
+            <p class="practitioner-card__desc">Relaxation, warm stone and pregnancy massage.</p>
+            <blockquote class="practitioner-card__quote">
+              <p>"Booking with Mara is the easiest part of my month. I always leave lighter than I arrived."</p>
+              <cite>Avery C.</cite>
+            </blockquote>
+          </div>
+        </article>
+
+        <article class="practitioner-card practitioner-card--priya">
+          <div class="practitioner-card__frame">
+            <span class="practitioner-card__photo practitioner-card__icon" role="img" aria-label="Priya, massage therapist"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 38C9 19 21 9 40 9c0 19-10 29-29 29z"/><path d="M11 36 31 17"/></svg></span>
+          </div>
+          <div class="practitioner-card__body">
+            <h3 class="practitioner-card__name">Priya</h3>
+            <p class="practitioner-card__title">Massage Therapist</p>
+            
+            <blockquote class="practitioner-card__quote">
+              <p>"Careful, unhurried work, and she checks in about pressure the whole way through."</p>
+              <cite>Reese D.</cite>
+            </blockquote>
+          </div>
+        </article>
+
+        <article class="practitioner-card practitioner-card--jun">
+          <div class="practitioner-card__frame">
+            <span class="practitioner-card__photo practitioner-card__icon" role="img" aria-label="Jun, reflexologist"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 38C16 34 14 24 24 11c10 13 8 23 0 27z"/><path d="M23 38C13 38 7 31 7 22c8 0 15 5 16 16z"/><path d="M25 38c10 0 16-7 16-16-8 0-15 5-16 16z"/></svg></span>
+          </div>
+          <div class="practitioner-card__body">
+            <h3 class="practitioner-card__name">Jun</h3>
+            <p class="practitioner-card__title">Reflexologist and Esthetician</p>
+            <p class="practitioner-card__desc">Reflexology and facials.</p>
+            <blockquote class="practitioner-card__quote">
+              <p>"My feet have never felt better. I fall asleep every time."</p>
+              <cite>Quinn F.</cite>
+            </blockquote>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="treatments" class="section treatments tone-espresso">
+    <div class="container">
+      <div class="slabel" data-reveal>
+        <span class="slabel__n">03</span>
+        <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+        <span class="slabel__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="shead" data-split="words">Treatments</h2>
+
+      <figure class="treatments__opener" data-reveal>
+        <img data-parallax src="assets/placeholder-wide.svg" alt="Placeholder for a photo of a massage treatment" width="1600" height="900" loading="lazy" decoding="async">
+      </figure>
+
+      <div class="treatments__group" data-reveal data-stagger="70">
+        <div class="treatments__group-head">
+          <h3 class="treatments__group-name">Bodywork</h3>
+          <p class="treatments__group-count">4 treatments</p>
+        </div>
+
+        <div class="treatment-row">
+          <p class="treatment-row__name">Relaxation Massage</p>
+          <p class="treatment-row__price">From $45</p>
+          <p class="treatment-row__with">With Mara</p>
+          <p class="treatment-row__desc">A steady, flowing massage to loosen tight muscles and settle a busy mind. Pressure is adjusted to suit you, from light to firm.</p>
+          <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book a relaxation massage</a></p>
+        </div>
+
+        <div class="treatment-row treatment-row--media" data-side="right">
+          <figure class="treatment-row__media">
+            <img data-parallax src="assets/placeholder-portrait.svg" alt="Placeholder for a photo of a hot stone treatment" width="1080" height="1440" loading="lazy" decoding="async">
+          </figure>
+          <div class="treatment-row__body">
+            <p class="treatment-row__name">Warm Stone Massage</p>
+            <p class="treatment-row__price">From $110</p>
+            <p class="treatment-row__with">With Mara</p>
+            <p class="treatment-row__desc">Smooth, heated stones are placed and glided along the back and legs while warmth soaks in. A good choice on cold days or when you carry a lot of tension.</p>
+            <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book a warm stone massage</a></p>
+          </div>
+        </div>
+
+        
+        <div class="stone-interaction">
+          <div class="stone-interaction__media" aria-hidden="true">
+            <img class="stone-interaction__bg" data-parallax src="assets/still-heat.jpg" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+          </div>
+          <button class="stone" id="heatStone" aria-describedby="heatStoneHint" aria-label="Press and hold to feel the hot stone warm">
+            <svg class="stone__mark" aria-hidden="true"><use href="#cairn"/></svg>
+            <span class="stone__halo" aria-hidden="true"></span>
+          </button>
+          <p id="heatStoneHint">Press and hold</p>
+          <div class="heat-reveal" id="heatReveal" data-state="idle" aria-live="polite">
+            <p class="heat-reveal__item heat-reveal__line">Warm stones, deep relaxation, tension melted away.</p>
+            <a class="heat-reveal__item btn btn--primary" href="#book">Book the warm stone treatment</a>
+          </div>
+        </div>
+
+        <div class="treatment-row">
+          <p class="treatment-row__name">Pregnancy Massage</p>
+          <p class="treatment-row__price">From $45</p>
+          <p class="treatment-row__with">With Mara</p>
+          <p class="treatment-row__desc">A supported, side-lying massage made for the changes of pregnancy. Gentle work for the lower back, hips and legs, in any trimester.</p>
+          <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book a pregnancy massage</a></p>
+        </div>
+
+        
+        <div class="treatment-row treatment-row--media" data-side="left">
+          <figure class="treatment-row__media">
+            <img data-parallax src="assets/tex-water.jpg" alt="Warm light rippling across a still water surface" width="1920" height="1080" loading="lazy" decoding="async">
+          </figure>
+          <div class="treatment-row__body">
+            <p class="treatment-row__name">Scalp and Shoulder Massage</p>
+            <p class="treatment-row__price">$70</p>
+            <p class="treatment-row__with">With Priya</p>
+            <p class="treatment-row__desc">Focused work on the scalp, neck and shoulders, done seated or reclined. It is a calm option for desk strain, headaches and restless evenings.</p>
+            <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book a scalp and shoulder massage</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="treatments__group" data-reveal data-stagger="70">
+        <div class="treatments__group-head">
+          <h3 class="treatments__group-name">Reflexology</h3>
+          <p class="treatments__group-count">1 treatment</p>
+        </div>
+
+        
+        <div class="treatment-row treatment-row--media" data-side="right">
+          <figure class="treatment-row__media">
+            <img data-parallax src="assets/still-towels.jpg" alt="Rolled cotton towels stacked on a linen surface in warm light" width="1080" height="1440" loading="lazy" decoding="async">
+          </figure>
+          <div class="treatment-row__body">
+            <p class="treatment-row__name">Foot Reflexology</p>
+            <p class="treatment-row__price">From $65</p>
+            <p class="treatment-row__with">With Jun</p>
+            <p class="treatment-row__desc">Firm, rhythmic pressure on the feet and lower legs to ease tired muscles and encourage rest. Sessions end with a slow, grounding foot rub.</p>
+            <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book foot reflexology</a></p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="treatments__group" data-reveal data-stagger="70">
+        <div class="treatments__group-head">
+          <h3 class="treatments__group-name">Facials</h3>
+          <p class="treatments__group-count">5 treatments</p>
+        </div>
+
+        <div class="treatment-row">
+          <p class="treatment-row__name">Glow Facial</p>
+          <p class="treatment-row__price">$85</p>
+          <p class="treatment-row__with">With Jun</p>
+          <p class="treatment-row__desc">A full cleanse, steam, gentle exfoliation and a nourishing mask, finished with a short face and neck massage. It leaves skin soft and bright.</p>
+          <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book the Glow Facial</a></p>
+        </div>
+
+        <div class="treatment-row treatment-row--media" data-side="left">
+          <figure class="treatment-row__media">
+            <img data-parallax src="assets/still-eucalyptus.jpg" alt="A eucalyptus sprig resting on a warm clay surface" width="1920" height="1080" loading="lazy" decoding="async">
+          </figure>
+          <div class="treatment-row__body">
+            <p class="treatment-row__name">Clarifying Facial (for teens and adults)</p>
+            <p class="treatment-row__price">$85</p>
+            <p class="treatment-row__with">With Jun</p>
+            <p class="treatment-row__desc">A deep-cleaning facial for skin that is prone to breakouts or congestion. We use calming masks and gentle extractions, then share a simple home routine.</p>
+            <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book the Clarifying Facial</a></p>
+          </div>
+        </div>
+
+        <div class="treatment-row treatment-row--media" data-side="right">
+          <figure class="treatment-row__media">
+            <img data-parallax src="assets/placeholder-portrait.svg" alt="Placeholder for a photo of a facial treatment" width="1080" height="1440" loading="lazy" decoding="async">
+          </figure>
+          <div class="treatment-row__body">
+            <p class="treatment-row__name">Lymph Drain Facial</p>
+            <p class="treatment-row__price">$95</p>
+            <p class="treatment-row__with">With Jun</p>
+            <p class="treatment-row__desc">A light, flowing facial massage with cupping tools to ease puffiness and sinus pressure. Skin looks fresh and rested afterward.</p>
+            <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book the Lymph Drain Facial</a></p>
+          </div>
+        </div>
+
+        <div class="treatment-row">
+          <p class="treatment-row__name">Hydrate Express Facial</p>
+          <p class="treatment-row__price">$55</p>
+          <p class="treatment-row__with">With Jun</p>
+          <p class="treatment-row__desc">A quick facial for when you have limited time. Layered hydrating masks and a cooling finish to bring comfort back to dry, tired skin.</p>
+          <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book the Hydrate Express Facial</a></p>
+        </div>
+
+        <div class="treatment-row treatment-row--media" data-side="left">
+          <figure class="treatment-row__media">
+            <img data-parallax src="assets/still-bottles.jpg" alt="Amber glass dropper bottles beside a folded muslin cloth" width="1080" height="1440" loading="lazy" decoding="async">
+          </figure>
+          <div class="treatment-row__body">
+            <p class="treatment-row__name">Calm Express Facial</p>
+            <p class="treatment-row__price">$55</p>
+            <p class="treatment-row__with">With Jun</p>
+            <p class="treatment-row__desc">A short, soothing facial for red or sensitive skin. Calming clay, a gentle exfoliant and a soft serum to settle the day.</p>
+            <p class="treatment-row__cta"><a class="btn btn--ghost btn--sm" href="#book">Book the Calm Express Facial</a></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section id="fees" class="section fees tone-cream">
+    <div class="fees__ground" aria-hidden="true">
+      <img src="assets/tex-contour.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+    </div>
+    <div class="container">
+      <div class="slabel" data-reveal>
+        <span class="slabel__n">04</span>
+        <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+        <span class="slabel__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="shead" data-split="words">Fees</h2>
+
+      <p class="fees__note">Prices include tax. Please give us 48 hours notice to change or cancel. Missed or very late appointments may be charged one third of the service price.</p>
+
+      <div class="fees__grid" data-reveal data-stagger="70">
+        <div class="fees__panel">
+          <table class="fees-table">
+            <caption>Relaxation or Pregnancy Massage</caption>
+            <thead>
+              <tr><th scope="col">20 min</th><th scope="col">30 min</th><th scope="col">45 min</th><th scope="col">60 min</th><th scope="col">75 min</th><th scope="col">90 min</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>$45</td><td>$60</td><td>$80</td><td>$98</td><td>$118</td><td>$138</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="fees__panel">
+          <table class="fees-table">
+            <caption>Scalp and Shoulder Massage</caption>
+            <thead>
+              <tr><th scope="col">Session</th><th scope="col">Price</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>40 min</td><td>$70</td></tr>
+            </tbody>
+          </table>
+          <p class="fees__addon">10 minute add&#8209;on to any massage, $15.</p>
+        </div>
+
+        <div class="fees__panel">
+          <table class="fees-table">
+            <caption>Warm Stone</caption>
+            <thead>
+              <tr><th scope="col">Session</th><th scope="col">Price</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>50 min</td><td>$110</td></tr>
+              <tr><td>80 min</td><td>$140</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="fees__panel">
+          <table class="fees-table">
+            <caption>Foot Reflexology</caption>
+            <thead>
+              <tr><th scope="col">Session</th><th scope="col">Price</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>40 min</td><td>$65</td></tr>
+              <tr><td>60 min</td><td>$85</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="fees__panel">
+          <table class="fees-table">
+            <caption>Facials</caption>
+            <thead>
+              <tr><th scope="col">Session</th><th scope="col">Price</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Express, 30 min</td><td>$55</td></tr>
+              <tr><td>Glow or Clarifying, 50 min</td><td>$85</td></tr>
+              <tr><td>Lymph Drain, 60 min</td><td>$95</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="fees__note">Questions about which treatment suits you? Call <a href="tel:+15550100102">(555) 010-0102</a>.</p>
+    </div>
+  </section>
+
+  
+  <section id="visit" class="section visit tone-tan">
+    <div class="container">
+      <div class="slabel" data-reveal>
+        <span class="slabel__n">05</span>
+        <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+        <span class="slabel__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="shead" data-split="words">Hours and finding us</h2>
+
+      <div class="visit__grid">
+        <div class="visit__hours" data-reveal data-stagger="70">
+          <div class="visit__hours-row is-closed">
+            <span class="visit__hours-day">Monday</span>
+            <span class="visit__hours-time">Closed</span>
+          </div>
+          <div class="visit__hours-row">
+            <span class="visit__hours-day">Tuesday</span>
+            <span class="visit__hours-time">9:00 a.m. to 7:00 p.m.</span>
+          </div>
+          <div class="visit__hours-row">
+            <span class="visit__hours-day">Wednesday</span>
+            <span class="visit__hours-time">9:00 a.m. to 7:00 p.m.</span>
+          </div>
+          <div class="visit__hours-row">
+            <span class="visit__hours-day">Thursday</span>
+            <span class="visit__hours-time">9:00 a.m. to 7:00 p.m.</span>
+          </div>
+          <div class="visit__hours-row">
+            <span class="visit__hours-day">Friday</span>
+            <span class="visit__hours-time">9:00 a.m. to 7:00 p.m.</span>
+          </div>
+          <div class="visit__hours-row">
+            <span class="visit__hours-day">Saturday</span>
+            <span class="visit__hours-time">9:00 a.m. to 3:00 p.m.</span>
+          </div>
+          <div class="visit__hours-row is-closed">
+            <span class="visit__hours-day">Sunday</span>
+            <span class="visit__hours-time">Closed</span>
+          </div>
+        </div>
+
+        <div class="visit__media" data-reveal>
+          <div class="visit__card">
+            <address class="visit__address-block">
+              123 Sample Street<br>Anytown, ON
+            </address>
+            <p><a href="tel:+15550100102">(555) 010-0102</a></p>
+            <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="reviews" class="section reviews tone-espresso">
+    <div class="reviews__ground" aria-hidden="true">
+      <img src="assets/tex-linen.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+    </div>
+    <div class="container">
+      <div class="slabel" data-reveal>
+        <span class="slabel__n">06</span>
+        <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+        <span class="slabel__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="shead" data-split="words">What people say</h2>
+
+      <div class="reviews__carousel" data-carousel>
+        <div class="reviews__view" data-carousel-view tabindex="0" role="group" aria-label="Reviews, scrolls sideways">
+          <div class="reviews__track" data-carousel-track data-reveal data-stagger="70">
+            <div class="review-card">
+              <span class="review-card__mark" aria-hidden="true">&ldquo;</span>
+              <blockquote class="review-card__quote">
+                <p>"A quiet, tidy space and a treatment that actually helped my sore shoulders."</p>
+              </blockquote>
+              <cite class="review-card__attrib">Jordan B.</cite>
+            </div>
+            <div class="review-card">
+              <span class="review-card__mark" aria-hidden="true">&ldquo;</span>
+              <blockquote class="review-card__quote">
+                <p>"Friendly front desk, no rush, and I could book the same week."</p>
+              </blockquote>
+              <cite class="review-card__attrib">Taylor H.</cite>
+            </div>
+            <div class="review-card">
+              <span class="review-card__mark" aria-hidden="true">&ldquo;</span>
+              <blockquote class="review-card__quote">
+                <p>"The facial left my skin calm and fresh. I will be back."</p>
+              </blockquote>
+              <cite class="review-card__attrib">Morgan S.</cite>
+            </div>
+          </div>
+        </div>
+        <button class="reviews__arrow reviews__arrow--prev" data-carousel-prev aria-label="Previous review">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="reviews__arrow reviews__arrow--next" data-carousel-next aria-label="Next review">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      
+      <div class="reviews__cta" data-reveal>
+        <p class="reviews__cta-lede">See why people keep coming back</p>
+        <a class="btn btn--ghost btn--sm" href="#book">Book an appointment</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="faq" class="section faq tone-cream">
+    <div class="faq__ground" aria-hidden="true">
+      <img src="assets/tex-steam.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+    </div>
+    <div class="container">
+      <div class="slabel" data-reveal>
+        <span class="slabel__n">07</span>
+        <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+        <span class="slabel__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="shead" data-split="words">Frequently asked questions</h2>
+
+      <div class="faq__list" data-reveal data-stagger="70">
+        <details class="faq-item">
+          <summary class="faq-item__q">What if I need to cancel?</summary>
+          <p class="faq-item__a">Please give us 48 hours notice. Missed or very late appointments may be charged one third of the service price.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">Is the pricing all in?</summary>
+          <p class="faq-item__a">Yes. The prices shown include tax.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">Do you offer gift cards?</summary>
+          <p class="faq-item__a">Yes. Gift cards are available for any amount at the front desk.</p>
+        </details>
+      </div>
+
+      
+      <div class="faq__cta" data-reveal>
+        <p class="faq__cta-lede">Ready to book your visit?</p>
+        <a class="btn btn--primary btn--sm" href="#book">Book an appointment</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="book" class="section book">
+    <div class="book__stage">
+      <img class="book__media" aria-hidden="true" alt="" src="assets/placeholder-square.svg" width="1920" height="1920" loading="lazy" decoding="async">
+      <div class="book__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="book__frame" data-reveal>
+          <div class="slabel">
+            <span class="slabel__n">08</span>
+            <svg class="slabel__glyph" aria-hidden="true"><use href="#cairn"/></svg>
+            <span class="slabel__rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="book__title shead" data-split="words">Book an appointment</h2>
+          <p class="book__lede">Book with Mara, Priya or Jun</p>
+        </div>
+
+        
+        <div class="book__panel" data-reveal>
+          <div class="book__panel-main">
+            <p class="book__status" data-hours-status hidden>
+              <span class="book__status-dot" aria-hidden="true"></span>
+              <span class="book__status-text"></span>
+            </p>
+            <h3 class="book__details-head">Hours</h3>
+            <div class="book__hours" data-hours>
+              <div class="book__hours-row" data-day="1" data-closed><span class="book__hours-day">Monday</span><span class="book__hours-time">Closed</span></div>
+              <div class="book__hours-row" data-day="2" data-open="540" data-close="1140"><span class="book__hours-day">Tuesday</span><span class="book__hours-time">9:00 a.m. to 7:00 p.m.</span></div>
+              <div class="book__hours-row" data-day="3" data-open="540" data-close="1140"><span class="book__hours-day">Wednesday</span><span class="book__hours-time">9:00 a.m. to 7:00 p.m.</span></div>
+              <div class="book__hours-row" data-day="4" data-open="540" data-close="1140"><span class="book__hours-day">Thursday</span><span class="book__hours-time">9:00 a.m. to 7:00 p.m.</span></div>
+              <div class="book__hours-row" data-day="5" data-open="540" data-close="1140"><span class="book__hours-day">Friday</span><span class="book__hours-time">9:00 a.m. to 7:00 p.m.</span></div>
+              <div class="book__hours-row" data-day="6" data-open="540" data-close="900"><span class="book__hours-day">Saturday</span><span class="book__hours-time">9:00 a.m. to 3:00 p.m.</span></div>
+              <div class="book__hours-row" data-day="0" data-closed><span class="book__hours-day">Sunday</span><span class="book__hours-time">Closed</span></div>
+            </div>
+          </div>
+
+          <div class="book__panel-side">
+            <div class="book__block">
+              <h3 class="book__details-head">Find us</h3>
+              <address class="book__address">123 Sample Street<br>Anytown, ON</address>
+            </div>
+            <div class="book__block">
+              <h3 class="book__details-head">Reach us</h3>
+              <a class="book__reach" href="tel:+15550100102">(555) 010-0102</a>
+              <a class="book__reach" href="mailto:hello@example.com">hello@example.com</a>
+            </div>
+            <div class="book__block">
+              <h3 class="book__details-head">Cancellation policy</h3>
+              <p class="book__details-text">Please give us 48 hours notice. Missed or very late appointments may be charged one third of the service price.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="book__actions" data-reveal>
+          <a class="btn btn--primary btn--magnetic" id="bookCta" data-magnetic href="#">Book an appointment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<div class="jump" aria-hidden="false">
+  <button class="jump-btn jump-up" id="jump-up" type="button" aria-label="Previous section" hidden>
+    <svg viewBox="0 0 30 9" aria-hidden="true" focusable="false"><use href="#chev"/></svg>
+  </button>
+  <button class="jump-btn jump-down" id="jump-down" type="button" aria-label="Next section" hidden>
+    <svg viewBox="0 0 30 9" aria-hidden="true" focusable="false"><use href="#chev"/></svg>
+  </button>
+</div>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid" data-reveal>
+      <div class="site-footer__brand">Driftwood</div>
+
+      <div class="site-footer__col">
+        <h3>Visit</h3>
+        <address>
+          123 Sample Street<br>Anytown, ON
+        </address>
+        <ul>
+          <li>Open Tuesday to Saturday</li>
+          <li>Evening appointments available</li>
+          <li><a href="#visit">Full hours</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15550100102">(555) 010-0102</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>&copy; 2026 Driftwood Massage Clinic</p>
+      <p class="site-footer__note">Sample website for a fictional business. Designed and built by <a href="https://haydnmcintyre.ca" rel="noopener">Haydn McIntyre</a>.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="film-engine.js" defer></script>
+<script src="site.js" defer></script>
+</body>
+</html>
