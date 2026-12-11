@@ -2218,6 +2218,14 @@
   } else {
     boot();
   }
+  /* Dead anchors: a link whose hash is empty or points at an id that does not
+     exist does nothing (no jump to the top). Real targets are untouched. */
+  doc.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href');
+    if (h === '#' || (h.length > 1 && !doc.getElementById(decodeURIComponent(h.slice(1))))) e.preventDefault();
+  }, true);
 })();
 
 /*
