@@ -995,14 +995,14 @@ strong, b {
 
 @media (orientation: landscape) and (pointer: coarse) and (max-height: 560px) {
   .hero__poster {
-    background-image: url('assets/placeholder-wide.svg');
+    background-image: url('assets/hero-wide-poster.jpg?v=3');
     background-position: center 30%;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero__poster {
-    background-image: url('assets/placeholder-wide.svg');
+    background-image: url('assets/hero-wide-poster.jpg?v=3');
     background-position: center 38%;
   }
 }
